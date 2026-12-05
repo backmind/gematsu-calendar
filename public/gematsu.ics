@@ -34,23 +34,11 @@ DTSTART:20271107T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261204T070000
-DTEND;TZID=America/New_York:20261204T080000
-DTSTAMP:20261203T235509
-CREATED:20261202T042813Z
-LAST-MODIFIED:20261202T042813Z
-UID:1090227-1796367600-1796371200@www.gematsu.com
-SUMMARY:Genshin Impact Version 7.3 "The World She Loves" Special Program
-DESCRIPTION:miHoYo will host the Genshin Impact Version 7.3 “The World She Loves” Special Program on December 4 at 4:00 a.m. PT / 7:00 a.m. ET. You will be able to watch it on Twitch (English)\, YouTube (English\, Japanese\, Korean)\, and Bilibili (Chinese). \nThis special program will feature the latest information about new game content and developments in Version 7.3\, as well as “drop” some redemption codes and other bonuses.
-URL:https://www.gematsu.com/event/genshin-impact-version-7-3-the-world-she-loves-special-program
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Genshin_12-04-26.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261205T060000
 DTEND;TZID=America/New_York:20261205T070000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004159
 CREATED:20261128T053416Z
-LAST-MODIFIED:20261128T053416Z
+LAST-MODIFIED:20261204T125635Z
 UID:1089839-1796450400-1796454000@www.gematsu.com
 SUMMARY:Silver Palace Official Launch Special Preview
 DESCRIPTION:Publisher Elementa and developer Silver Studio will host the Silver Palace Official Launch Special Preview on December 5 at 3:00 a.m. PT / 6:00 a.m. ET. You will be able to watch it on YouTube (English\, Japanese\, Korean\, Traditional Chinese) and Twitch. \nThe broadcast will feature the latest information ahead of the free-to-play open-world action adventure RPG’s launch on December 14.
@@ -60,19 +48,19 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261205T120000
 DTEND;TZID=America/New_York:20261205T123000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004159
 CREATED:20261105T171719Z
-LAST-MODIFIED:20261204T033540Z
+LAST-MODIFIED:20261204T200629Z
 UID:1087481-1796472000-1796473800@www.gematsu.com
 SUMMARY:Wholesome Snack 2026
-DESCRIPTION:Wholesome Games will host Wholesome Snack 2026 on December 5 at 9:00 a.m. PT / 12:00 p.m. ET. You will be able to watch it on YouTube and Twitch. \nThe broadcast will feature more than 25 “hopeful and uplifting games\,” including news\, world premieres\, demo announcements\, and other surprises. \nConfirmed titles include: \nBad Magpie (via)The Birdwatcher’s Journal (via)Fae & Fauna (via)Haunted Cleaner (via)Kitaria Fables 2 (via)Moomintroll: Winter’s Warmth (via)Tiny Bookshop (via)WATERFUL (Lenja Kaufmann) (via)
+DESCRIPTION:Wholesome Games will host Wholesome Snack 2026 on December 5 at 9:00 a.m. PT / 12:00 p.m. ET. You will be able to watch it on YouTube and Twitch. \nThe broadcast will feature more than 25 “hopeful and uplifting games\,” including news\, world premieres\, demo announcements\, and other surprises. \nConfirmed titles include: \nBad Magpie (via)The Birdwatcher’s Journal (via)Dressmaker (via)Fae & Fauna (via)Haunted Cleaner (via)Kitaria Fables 2 (via)Moomintroll: Winter’s Warmth (via)Tiny Bookshop (via)Unannounced Alientrap title (via)WATERFUL (Lenja Kaufmann) (via)
 URL:https://www.gematsu.com/event/wholesome-snack-2026
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/11/Event_Wholesome-Snack_12-05-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261208T190000
 DTEND;TZID=America/New_York:20261208T210000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004159
 CREATED:20261129T200738Z
 LAST-MODIFIED:20261129T200738Z
 UID:1089877-1796756400-1796763600@www.gematsu.com
@@ -84,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261209T063000
 DTEND;TZID=America/New_York:20261209T073000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004159
 CREATED:20261203T122913Z
 LAST-MODIFIED:20261203T122913Z
 UID:1090535-1796797800-1796801400@www.gematsu.com
@@ -96,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261209T130000
 DTEND;TZID=America/New_York:20261209T140000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004159
 CREATED:20261129T200304Z
 LAST-MODIFIED:20261129T200304Z
 UID:1089875-1796821200-1796824800@www.gematsu.com
@@ -108,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T200000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004159
 CREATED:20261129T195806Z
 LAST-MODIFIED:20261202T140503Z
 UID:1089871-1796842800-1796846400@www.gematsu.com
@@ -120,7 +108,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261210T130000
 DTEND;TZID=America/New_York:20261210T140000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004159
 CREATED:20261129T201351Z
 LAST-MODIFIED:20261129T201351Z
 UID:1089879-1796907600-1796911200@www.gematsu.com
@@ -130,21 +118,33 @@ URL:https://www.gematsu.com/event/the-uploadvr-showcase-winter-2026
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/11/Event_UploadVR_12-10-26.jpg
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261210T160000
+DTEND;TZID=America/New_York:20261210T170000
+DTSTAMP:20261205T004159
+CREATED:20261204T201703Z
+LAST-MODIFIED:20261204T201703Z
+UID:1091014-1796918400-1796922000@www.gematsu.com
+SUMMARY:Deutsche Indie Showcase: Winter 2026
+DESCRIPTION:1UP Management will host Deutsche Indie Showcase: Winter 2026 on December 10 at 1:00 p.m. PT / 4:00 p.m. ET. You will be able to watch it on YouTube. \nThe broadcast will spotlight 50 games developed by independent studios based in Germany\, Austria\, and Switzerland.
+URL:https://www.gematsu.com/event/deutsche-indie-showcase-winter-2026
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_German-Indies_12-10-26.jpg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261210T193000
 DTEND;TZID=America/New_York:20261210T230000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004159
 CREATED:20261019T045734Z
-LAST-MODIFIED:20261204T004233Z
+LAST-MODIFIED:20261205T045618Z
 UID:1085176-1796931000-1796943600@www.gematsu.com
 SUMMARY:The Game Awards 2026
-DESCRIPTION:The Game Awards 2026 will be held on December 10 at 4:30 p.m. PT / 7:30 p.m. ET at Peacock Theater in Los Angeles\, California. You will be able to watch it on YouTube. \nThe 2026 broadcast also marks the first time the show will be streamed live on Disney+. According to a press release\, “viewers can expect major announcements and surprises from some of Disney’s most anticipated titles in gaming.” \nConfirmed games include: \nEXODUS (via)Guilty Gear: Strive – Next guest downloadable content character (via)NAKWON: LAST PARADISE – New trailer and next playtest dates (via)Vindictus: Defying Fate (via)The Witcher IV (via)
+DESCRIPTION:The Game Awards 2026 will be held on December 10 at 4:30 p.m. PT / 7:30 p.m. ET at Peacock Theater in Los Angeles\, California. You will be able to watch it on YouTube. \nThe 2026 broadcast also marks the first time the show will be streamed live on Disney+. According to a press release\, “viewers can expect major announcements and surprises from some of Disney’s most anticipated titles in gaming.” \nConfirmed games include: \nAtomic Heart: The CUBE (via) – World premiere new lookEXODUS (via)Guilty Gear: Strive – Next guest downloadable content character (via)NAKWON: LAST PARADISE – New trailer and next playtest dates (via)Vindictus: Defying Fate (via)The Witcher IV (via)\nSpecial performances include: \nGrand Theft Auto VI – A special live performance (via)\nOther teases include: \nSoul – “A rare opportunity and a new first for The Game Awards… we’re premiering a new technology live on our stage that will literally change your future.” (via)
 URL:https://www.gematsu.com/event/the-game-awards-2026
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/10/Event_TGA_12-10-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261211T060000
 DTEND;TZID=America/New_York:20261211T070000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004200
 CREATED:20261204T031938Z
 LAST-MODIFIED:20261204T031938Z
 UID:1090888-1796968800-1796972400@www.gematsu.com
@@ -156,19 +156,19 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261220T030000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004200
 CREATED:20261013T023909Z
-LAST-MODIFIED:20261013T023957Z
+LAST-MODIFIED:20261204T060813Z
 UID:1083778-1797620400-1797735600@www.gematsu.com
 SUMMARY:Jump Festa 2027
-DESCRIPTION:Jump Festa 2027 will run from December 19 to 20 at Makuhari Messe in Chiba\, Japan. \nMore details to come.
+DESCRIPTION:Jump Festa 2027 will run from December 19 to 20 at Makuhari Messe in Chiba\, Japan. \nVideo game-related exhibitors include: \nBandai Namco Entertainment\nBLEACH Mirrors High (iOS\, Android)Digimon UP (iOS\, Android)Naruto Mobile (iOS\, Android)One Piece: Grand Gourment (Switch 2\, Switch\, PC\, iOS\, Android)One Piece: Treasure Cruise (iOS\, Android)\nShueisha Games\nHOSHiN ENGi Re:surrection (PS5\, Switch 2\, PC)Jujutsu Kaisen Rumble: Survivaton (PS5\, Xbox Series\, Switch 2\, PC)\nSquare Enix (Jump Festa 2027 special website)\nDragon Quest Monsters: The Withered World (PS5\, Xbox Series\, Switch 2\, Switch\, PC) – TheaterFinal Fantasy VII Revelation (PS5\, Xbox Series\, Switch 2\, PC) – TheaterFinal Fantasy XIV: Evercold (PS5\, Xbox Series\, Switch 2\, PS4\, PC) – TheaterRomancing SaGa 3: Destinies United (PS5\, Xbox Series\, Switch 2\, Switch\, PC) – Theater
 URL:https://www.gematsu.com/event/jump-festa-2027
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/10/Event_Jump-Festa-2027_12-19-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261231T080000
 DTEND;TZID=America/New_York:20261231T090000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004200
 CREATED:20261111T132337Z
 LAST-MODIFIED:20261111T132337Z
 UID:1088006-1798704000-1798707600@www.gematsu.com
@@ -180,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270520T210000
 DTEND;TZID=America/New_York:20270523T040000
-DTSTAMP:20261203T235509
+DTSTAMP:20261205T004200
 CREATED:20261029T054511Z
 LAST-MODIFIED:20261029T054511Z
 UID:1086660-1810846800-1811044800@www.gematsu.com
