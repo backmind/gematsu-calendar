@@ -1,13 +1,28 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Gematsu - ECPv5.16.4//NONSGML v1.0//EN
+PRODID:-//Gematsu - ECPv6.18.5.1//NONSGML v1.0//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Gematsu
 X-ORIGINAL-URL:https://www.gematsu.com
 X-WR-CALDESC:Events for Gematsu
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-Robots-Tag:noindex
+X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
 TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20250309T070000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20251102T060000
+END:STANDARD
 BEGIN:DAYLIGHT
 TZOFFSETFROM:-0500
 TZOFFSETTO:-0400
@@ -32,83 +47,59 @@ TZOFFSETTO:-0500
 TZNAME:EST
 DTSTART:20271107T060000
 END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20280312T070000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20281105T060000
+END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261209T063000
-DTEND;TZID=America/New_York:20261209T073000
-DTSTAMP:20261209T030440
-CREATED:20261203T122913Z
-LAST-MODIFIED:20261203T122913Z
-UID:1090535-1796797800-1796801400@www.gematsu.com
-SUMMARY:Neverness to Everness Version 1.6 Update "Crimson Vows and Final Bows" Preview Special Program
-DESCRIPTION:Publisher Perfect World Games and developer Hotta Studio will host the free-to-play supernatural urban open-world action RPG Neverness to Everness Version 1.6 Update “Crimson Vows and Final Bows” Preview Special Program on December 9 at 3:30 a.m. PT / 6:30 a.m. ET. You will be able to watch it on YouTube (English\, Japanese\, Korean) and Twitch.
-URL:https://www.gematsu.com/event/neverness-to-everness-version-1-6-update-crimson-vows-and-final-bows-preview-special-program
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_NTE_12-09-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261209T120000
-DTEND;TZID=America/New_York:20261209T130000
-DTSTAMP:20261209T030440
-CREATED:20261129T200304Z
-LAST-MODIFIED:20261209T050820Z
-UID:1089875-1796817600-1796821200@www.gematsu.com
-SUMMARY:Day of the Devs: The Game Awards 2026 Edition
-DESCRIPTION:Double Fine Productions and iam8bit will host Day of the Devs: The Game Awards 2026 Edition on December 9 at 9:00 a.m. PT / 12:00 p.m. ET. You will be able to watch it on YouTube and Twitch. \nThe broadcast will showcase a freshly curated batch of upcoming independent games. \nConfirmed games include: \nBad MagpieCassette Beasts 2002Demi and the Fractured DreamFeather’s EdgeGLASSHOUSEMachinarium 2Midnight HordeMoomintroll: Winter’s WarmthMR. RECORDSPixelJunk Monsters 3Pony Island 2: Panda CircusThere Are No Ghosts at the GrandUnannounced Mirror Error titleUnannounced Outerloop Games titleUnannounced Tender Claws titleUnannounced ustwo games titleAnd more!\nSponsors include Annapurna Interactive\, fortyseven\, The Game Awards\, Hyper Games\, Jackbox Games\, Kinetic Games\, PlaySide\, PM Studios\, Sony Interactive Entertainment (PlayStation)\, Summer Game Fest\, Xbox (ID@Xbox)\, and Xsolla.
-URL:https://www.gematsu.com/event/day-of-the-devs-the-game-awards-2026-edition
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/11/Event_Day-of-the-Devs_12-09-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261209T190000
-DTEND;TZID=America/New_York:20261209T200000
-DTSTAMP:20261209T030440
-CREATED:20261129T195806Z
-LAST-MODIFIED:20261205T181136Z
-UID:1089871-1796842800-1796846400@www.gematsu.com
-SUMMARY:Women-Led Games Showcase: The Game Awards Edition 2026
-DESCRIPTION:Women-Led Games will host Women-Led Games Showcase: The Game Awards Edition 2026 on December 9 at 4:00 p.m. PT / 7:00 p.m. ET. You will be able to watch it on YouTube and Twitch. \nThe broadcast will feature more than 40 titles from women-led and majority-women teams\, including five world premieres\, a slate of fresh announcements\, and six games launching with the showcase Steam event. \nSponsors include Future Friends Games\, Humble Reeds\, Landfall\, Lowbirth Games\, OmniMegaSuperCorp\, Pillow Fight Games\, Studio Imugi\, and Whitethorn Games.
-URL:https://www.gematsu.com/event/women-led-games-showcase-the-game-awards-edition-2026
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/11/Event_Women-Led-Games-TGA-2026_12-09-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261210T130000
-DTEND;TZID=America/New_York:20261210T140000
-DTSTAMP:20261209T030440
+DTSTART;TZID=America/New_York:20261210T160000
+DTEND;TZID=America/New_York:20261210T170000
+DTSTAMP:20261210T201503Z
 CREATED:20261129T201351Z
-LAST-MODIFIED:20261129T201351Z
-UID:1089879-1796907600-1796911200@www.gematsu.com
+LAST-MODIFIED:20261210T201503Z
+UID:1089879-1796918400-1796922000@www.gematsu.com
 SUMMARY:The UploadVR Showcase: Winter 2026
-DESCRIPTION:UploadVR will host the The UploadVR Showcase: Winter 2026 on December 10 at 10:00 a.m. PT / 1:00 p.m. ET. You will be able to watch it on YouTube.
+DESCRIPTION:UploadVR will host the The UploadVR Showcase: Winter 2026 on December 10 at 1:00 p.m. PT / 4:00 p.m. ET. You will be able to watch it on YouTube.
 URL:https://www.gematsu.com/event/the-uploadvr-showcase-winter-2026
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/11/Event_UploadVR_12-10-26.jpg
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/11/Event_UploadVR-Showcase-Winter-2026_12-10-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261210T160000
 DTEND;TZID=America/New_York:20261210T170000
-DTSTAMP:20261209T030440
+DTSTAMP:20261210T201616Z
 CREATED:20261204T201703Z
-LAST-MODIFIED:20261204T201703Z
+LAST-MODIFIED:20261210T201616Z
 UID:1091014-1796918400-1796922000@www.gematsu.com
-SUMMARY:Deutsche Indie Showcase: Winter 2026
-DESCRIPTION:1UP Management will host Deutsche Indie Showcase: Winter 2026 on December 10 at 1:00 p.m. PT / 4:00 p.m. ET. You will be able to watch it on YouTube. \nThe broadcast will spotlight 50 games developed by independent studios based in Germany\, Austria\, and Switzerland.
-URL:https://www.gematsu.com/event/deutsche-indie-showcase-winter-2026
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_German-Indies_12-10-26.jpg
+SUMMARY:Deutsche Indie Showcase: Winter Edition 2026
+DESCRIPTION:1UP Management will host Deutsche Indie Showcase: Winter Edition 2026 on December 10 at 1:00 p.m. PT / 4:00 p.m. ET. You will be able to watch it on YouTube. \nThe broadcast will spotlight 45 games developed by independent studios based in Germany\, Austria\, and Switzerland.
+URL:https://www.gematsu.com/event/deutsche-indie-showcase-winter-edition-2026
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Deutsche-Indie-Showcase-Winter-Edition-2026_12-10-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261210T193000
 DTEND;TZID=America/New_York:20261210T230000
-DTSTAMP:20261209T030440
+DTSTAMP:20261209T150827Z
 CREATED:20261019T045734Z
-LAST-MODIFIED:20261209T033415Z
+LAST-MODIFIED:20261209T150827Z
 UID:1085176-1796931000-1796943600@www.gematsu.com
 SUMMARY:The Game Awards 2026
-DESCRIPTION:The Game Awards 2026 will be held on December 10 at 4:30 p.m. PT / 7:30 p.m. ET at Peacock Theater in Los Angeles\, California. You will be able to watch it on YouTube. \nThe 2026 broadcast also marks the first time the show will be streamed live on Disney+. According to a press release\, “viewers can expect major announcements and surprises from some of Disney’s most anticipated titles in gaming.” \nConfirmed games include: \nAtomic Heart: The CUBE – World premiere new look (via)Crossfire – “What does the sea remember? Uncover the truth at The Game Awards” (via)EXODUS (via)Fortnite – An “exciting announcement” (via)Guilty Gear: Strive – Next guest downloadable content character (via)Marvel Rivals (via)NAKWON: LAST PARADISE – New trailer and next playtest dates (via)Resident Evil Veronica (via)Tomb Raider: Legacy of Atlantis – New trailer (via)Vindictus: Defying Fate (via)The Witcher IV (via)\nSpecial performances include: \nGrand Theft Auto VI – A special live performance (via)Persona – A special performance celebrating the Persona series’ 30th anniversary (via)\nPresenters include: \nDonnie Yen (via)Guillaume Broche (via)Hunter Schafer (via)\nOther teases include: \nSoul – “A rare opportunity and a new first for The Game Awards… we’re premiering a new technology live on our stage that will literally change your future.” (via)
+DESCRIPTION:The Game Awards 2026 will be held on December 10 at 4:30 p.m. PT / 7:30 p.m. ET at Peacock Theater in Los Angeles\, California. You will be able to watch it on YouTube. \nThe 2026 broadcast also marks the first time the show will be streamed live on Disney+. According to a press release\, “viewers can expect major announcements and surprises from some of Disney’s most anticipated titles in gaming.” \nConfirmed games include: \nAtomic Heart: The CUBE – World premiere new look (via)Crossfire – “What does the sea remember? Uncover the truth at The Game Awards” (via)EXODUS (via)Fortnite – An “exciting announcement” (via)Guilty Gear: Strive – Next guest downloadable content character (via)Marvel Rivals (via)NAKWON: LAST PARADISE – New trailer and next playtest dates (via)Resident Evil Veronica (via)Tomb Raider: Legacy of Atlantis – New trailer (via)Vindictus: Defying Fate (via)The Witcher IV (via)\nSpecial performances include: \nGrand Theft Auto VI – A special live performance (via)Persona – A special performance celebrating the Persona series’ 30th anniversary (via)\nPresenters include: \nCasey Hudson (via)Donnie Yen (via)Guillaume Broche (via)Hunter Schafer (via)Sophia Lillis (via)\nOther teases include: \nSoul – “A rare opportunity and a new first for The Game Awards… we’re premiering a new technology live on our stage that will literally change your future.” (via)
 URL:https://www.gematsu.com/event/the-game-awards-2026
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/10/Event_TGA_12-10-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261211T060000
 DTEND;TZID=America/New_York:20261211T070000
-DTSTAMP:20261209T030441
+DTSTAMP:20261204T031938Z
 CREATED:20261204T031938Z
 LAST-MODIFIED:20261204T031938Z
 UID:1090888-1796968800-1796972400@www.gematsu.com
@@ -120,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261211T063000
 DTEND;TZID=America/New_York:20261211T073000
-DTSTAMP:20261209T030441
+DTSTAMP:20261207T134103Z
 CREATED:20261207T134103Z
 LAST-MODIFIED:20261207T134103Z
 UID:1091170-1796970600-1796974200@www.gematsu.com
@@ -132,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261211T220000
 DTEND;TZID=America/New_York:20261211T233000
-DTSTAMP:20261209T030441
+DTSTAMP:20261208T144049Z
 CREATED:20261208T144049Z
 LAST-MODIFIED:20261208T144049Z
 UID:1091449-1797026400-1797031800@www.gematsu.com
@@ -144,7 +135,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261212T060000
 DTEND;TZID=America/New_York:20261212T063000
-DTSTAMP:20261209T030441
+DTSTAMP:20261205T145849Z
 CREATED:20261205T145849Z
 LAST-MODIFIED:20261205T145849Z
 UID:1091021-1797055200-1797057000@www.gematsu.com
@@ -156,9 +147,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261215T050000
 DTEND;TZID=America/New_York:20261215T060000
-DTSTAMP:20261209T030441
+DTSTAMP:20261209T110652Z
 CREATED:20261208T151354Z
-LAST-MODIFIED:20261208T151354Z
+LAST-MODIFIED:20261209T110652Z
 UID:1091458-1797310800-1797314400@www.gematsu.com
 SUMMARY:Demon Slayer Corps Report Special Edition: Demon Slayer: Kimetsu no Yaiba Mobile Game New Information
 DESCRIPTION:Aniplex will host the “Demon Slayer Corps Report Special Edition: Demon Slayer: Kimetsu no Yaiba Mobile Game New Information” live stream on December 15 at 2:00 a.m. PT / 5:00 a.m. ET / 19:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature new information on the first official mobile game from Demon Slayer: Kimetsu no Yaiba. Presenters include Akari Kito (Japanese voice actor for Nezuko Kamado)\, Hideki Nishino (producer Demon Slayer: Kimetsu no Yaiba mobile game)\, and Yuma Takahashi (producer of the Demon Slayer: Kimetsu no Yaiba anime).
@@ -166,9 +157,21 @@ URL:https://www.gematsu.com/event/demon-slayer-corps-report-special-edition-demo
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Demon-Slayer-Mobile_12-15-26.jpg
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261215T060000
+DTEND;TZID=America/New_York:20261215T070000
+DTSTAMP:20261210T122539Z
+CREATED:20261210T122539Z
+LAST-MODIFIED:20261210T122539Z
+UID:1092018-1797314400-1797318000@www.gematsu.com
+SUMMARY:Suikoden Live Vol. 9
+DESCRIPTION:Konami will host the “Suikoden Live Vol. 9″ live stream on December 15 at 20:00 JST in celebration of the game’s launch. You will be able to watch it on YouTube. \nThe broadcast will feature the latest information on Suikoden STAR LEAP with hosts Itcho Mori and Hika Tsukishiro\, with guests Shun Horie and Miki Higashino.
+URL:https://www.gematsu.com/event/suikoden-live-vol-9
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Suikoden-Live_12-15-26.jpg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T100000
-DTSTAMP:20261209T030441
+DTSTAMP:20261207T173058Z
 CREATED:20261207T173058Z
 LAST-MODIFIED:20261207T173058Z
 UID:1091199-1797498000-1797501600@www.gematsu.com
@@ -180,7 +183,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261220T030000
-DTSTAMP:20261209T030441
+DTSTAMP:20261204T060813Z
 CREATED:20261013T023909Z
 LAST-MODIFIED:20261204T060813Z
 UID:1083778-1797620400-1797735600@www.gematsu.com
@@ -192,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261231T080000
 DTEND;TZID=America/New_York:20261231T090000
-DTSTAMP:20261209T030441
+DTSTAMP:20261111T132337Z
 CREATED:20261111T132337Z
 LAST-MODIFIED:20261111T132337Z
 UID:1088006-1798704000-1798707600@www.gematsu.com
@@ -204,7 +207,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270520T210000
 DTEND;TZID=America/New_York:20270523T040000
-DTSTAMP:20261209T030441
+DTSTAMP:20261029T054511Z
 CREATED:20261029T054511Z
 LAST-MODIFIED:20261029T054511Z
 UID:1086660-1810846800-1811044800@www.gematsu.com
