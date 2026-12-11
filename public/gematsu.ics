@@ -61,66 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261210T160000
-DTEND;TZID=America/New_York:20261210T170000
-DTSTAMP:20261210T201503Z
-CREATED:20261129T201351Z
-LAST-MODIFIED:20261210T201503Z
-UID:1089879-1796918400-1796922000@www.gematsu.com
-SUMMARY:The UploadVR Showcase: Winter 2026
-DESCRIPTION:UploadVR will host the The UploadVR Showcase: Winter 2026 on December 10 at 1:00 p.m. PT / 4:00 p.m. ET. You will be able to watch it on YouTube.
-URL:https://www.gematsu.com/event/the-uploadvr-showcase-winter-2026
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/11/Event_UploadVR-Showcase-Winter-2026_12-10-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261210T160000
-DTEND;TZID=America/New_York:20261210T170000
-DTSTAMP:20261210T201616Z
-CREATED:20261204T201703Z
-LAST-MODIFIED:20261210T201616Z
-UID:1091014-1796918400-1796922000@www.gematsu.com
-SUMMARY:Deutsche Indie Showcase: Winter Edition 2026
-DESCRIPTION:1UP Management will host Deutsche Indie Showcase: Winter Edition 2026 on December 10 at 1:00 p.m. PT / 4:00 p.m. ET. You will be able to watch it on YouTube. \nThe broadcast will spotlight 45 games developed by independent studios based in Germany\, Austria\, and Switzerland.
-URL:https://www.gematsu.com/event/deutsche-indie-showcase-winter-edition-2026
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Deutsche-Indie-Showcase-Winter-Edition-2026_12-10-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261210T193000
-DTEND;TZID=America/New_York:20261210T230000
-DTSTAMP:20261209T150827Z
-CREATED:20261019T045734Z
-LAST-MODIFIED:20261209T150827Z
-UID:1085176-1796931000-1796943600@www.gematsu.com
-SUMMARY:The Game Awards 2026
-DESCRIPTION:The Game Awards 2026 will be held on December 10 at 4:30 p.m. PT / 7:30 p.m. ET at Peacock Theater in Los Angeles\, California. You will be able to watch it on YouTube. \nThe 2026 broadcast also marks the first time the show will be streamed live on Disney+. According to a press release\, “viewers can expect major announcements and surprises from some of Disney’s most anticipated titles in gaming.” \nConfirmed games include: \nAtomic Heart: The CUBE – World premiere new look (via)Crossfire – “What does the sea remember? Uncover the truth at The Game Awards” (via)EXODUS (via)Fortnite – An “exciting announcement” (via)Guilty Gear: Strive – Next guest downloadable content character (via)Marvel Rivals (via)NAKWON: LAST PARADISE – New trailer and next playtest dates (via)Resident Evil Veronica (via)Tomb Raider: Legacy of Atlantis – New trailer (via)Vindictus: Defying Fate (via)The Witcher IV (via)\nSpecial performances include: \nGrand Theft Auto VI – A special live performance (via)Persona – A special performance celebrating the Persona series’ 30th anniversary (via)\nPresenters include: \nCasey Hudson (via)Donnie Yen (via)Guillaume Broche (via)Hunter Schafer (via)Sophia Lillis (via)\nOther teases include: \nSoul – “A rare opportunity and a new first for The Game Awards… we’re premiering a new technology live on our stage that will literally change your future.” (via)
-URL:https://www.gematsu.com/event/the-game-awards-2026
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/10/Event_TGA_12-10-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261211T060000
-DTEND;TZID=America/New_York:20261211T070000
-DTSTAMP:20261204T031938Z
-CREATED:20261204T031938Z
-LAST-MODIFIED:20261204T031938Z
-UID:1090888-1796968800-1796972400@www.gematsu.com
-SUMMARY:Wuthering Waves Version 4.0 Preview Special Broadcast
-DESCRIPTION:Kuro Games will host the Wuthering Waves Version 4.0 Preview Special Broadcast on December 11 at 3:00 a.m. PT / 6:00 a.m. ET / 20:00 JST. You will be able to watch it on YouTube (English\, Japanese\, Korean).
-URL:https://www.gematsu.com/event/wuthering-waves-version-4-0-preview-special-broadcast
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Wuthering-Waves_12-11-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261211T063000
-DTEND;TZID=America/New_York:20261211T073000
-DTSTAMP:20261207T134103Z
-CREATED:20261207T134103Z
-LAST-MODIFIED:20261207T134103Z
-UID:1091170-1796970600-1796974200@www.gematsu.com
-SUMMARY:Honkai: Star Rail Version 4.8 "Traveler from the Film Reel" Special Program
-DESCRIPTION:miHoYo will host the Honkai: Star Rail Version 4.8 “Traveler from the Film Reel” Special Program on December 11 at 3:30 a.m. PT / 6:30 a.m. ET. You will be able to watch it on YouTube (English\, Japanese\, Korean\, Traditional Chinese). \nThe description reads: “‘”The phantom of Finality returns once more\, and destiny’s coercion follows like a shadow. Deep within the anomaly\, a traveler from another cosmos eagerly awaits your arrival…’ This program includes special collaboration content and news from another cosmos.”
-URL:https://www.gematsu.com/event/honkai-star-rail-version-4-8-traveler-from-the-film-reel-special-program
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Honkai-Star-Rail_12-11-26.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261211T220000
 DTEND;TZID=America/New_York:20261211T233000
 DTSTAMP:20261208T144049Z
@@ -167,6 +107,18 @@ SUMMARY:Suikoden Live Vol. 9
 DESCRIPTION:Konami will host the “Suikoden Live Vol. 9″ live stream on December 15 at 20:00 JST in celebration of the game’s launch. You will be able to watch it on YouTube. \nThe broadcast will feature the latest information on Suikoden STAR LEAP with hosts Itcho Mori and Hika Tsukishiro\, with guests Shun Horie and Miki Higashino.
 URL:https://www.gematsu.com/event/suikoden-live-vol-9
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Suikoden-Live_12-15-26.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261216T170000
+DTEND;TZID=America/New_York:20261216T173000
+DTSTAMP:20261211T051951Z
+CREATED:20261211T051951Z
+LAST-MODIFIED:20261211T051951Z
+UID:1092427-1797440400-1797442200@www.gematsu.com
+SUMMARY:Mega Man 39th Anniversary Special
+DESCRIPTION:Capcom will host a Mega Man Anniversary Special broadcast celebrating Mega Man‘s 39th anniversary on December 16 at 2:00 p.m. PT / 5:00 p.m. ET / September 17 at 07:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature the latest information on Mega Man: Dual Override\, including its release date.
+URL:https://www.gematsu.com/event/mega-man-39th-anniversary-special
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Mega-Man_12-16-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261217T090000
