@@ -61,28 +61,16 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261211T220000
-DTEND;TZID=America/New_York:20261211T233000
-DTSTAMP:20261208T144049Z
-CREATED:20261208T144049Z
-LAST-MODIFIED:20261208T144049Z
-UID:1091449-1797026400-1797031800@www.gematsu.com
-SUMMARY:Until Dawn 2 LIVE: Cast and Game Preview
-DESCRIPTION:Publisher Sony Interactive Entertainment and developer Firesprite Games will host “Until Dawn 2 LIVE: Cast and Game Preview” on December 11 at 7:00 p.m. PT / 10:00 p.m. ET. You will be able to watch it on YouTube. \nThe special theater presentation will feature a 75-minute look at Until Dawn 2 gameplay and moderated discussion with members of the development team and cast. Viewers will “get a closer look at the characters\, choices\, and terrifying consequences at the heart of Until Dawn 2\, and hear directly from the people bringing this next chapter of interactive horror to life.”
-URL:https://www.gematsu.com/event/until-dawn-2-live-cast-and-game-preview
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Until-Dawn-2_12-11-26.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261212T060000
 DTEND;TZID=America/New_York:20261212T063000
-DTSTAMP:20261205T145849Z
+DTSTAMP:20261212T042758Z
 CREATED:20261205T145849Z
-LAST-MODIFIED:20261205T145849Z
+LAST-MODIFIED:20261212T042758Z
 UID:1091021-1797055200-1797057000@www.gematsu.com
 SUMMARY:Digimon Times Vol. 04
-DESCRIPTION:Bandai will host the Digimon Times Vol. 04 broadcast on December 12 at 20:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature the latest updates on Digimon anime\, games\, the Digimon Card Game\, merchandise\, events\, and more\, including the latest news on the Digimon Story: Time Stranger expansion expansion downloadable content “A Hero’s Eternal Legacy.”
+DESCRIPTION:Bandai will host the Digimon Times Vol. 04 broadcast on December 12 at 3:00 a.m. PT / 6:00 a.m. ET / 20:00 JST. You will be able to watch it on YouTube (English\, Japanese). \nThe broadcast will feature the latest updates on Digimon anime\, games\, the Digimon Card Game\, merchandise\, events\, and more\, including the latest news on the Digimon Story: Time Stranger expansion downloadable content “A Hero’s Eternal Legacy.”
 URL:https://www.gematsu.com/event/digimon-times-vol-04
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_DigiTimes-Inits_12-12-26.jpg
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Digimon-Times-Vol-04_12-12-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261215T050000
@@ -111,14 +99,14 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261216T170000
 DTEND;TZID=America/New_York:20261216T173000
-DTSTAMP:20261211T051951Z
+DTSTAMP:20261211T215424Z
 CREATED:20261211T051951Z
-LAST-MODIFIED:20261211T051951Z
+LAST-MODIFIED:20261211T215424Z
 UID:1092427-1797440400-1797442200@www.gematsu.com
 SUMMARY:Mega Man 39th Anniversary Special
-DESCRIPTION:Capcom will host a Mega Man Anniversary Special broadcast celebrating Mega Man‘s 39th anniversary on December 16 at 2:00 p.m. PT / 5:00 p.m. ET / September 17 at 07:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature the latest information on Mega Man: Dual Override\, including its release date.
+DESCRIPTION:Capcom will host a Mega Man Anniversary Special broadcast celebrating Mega Man‘s 39th anniversary on December 16 at 2:00 p.m. PT / 5:00 p.m. ET / September 17 at 07:00 JST. You will be able to watch it on YouTube (English\, Japanese). \nThe broadcast will feature the latest information on Mega Man: Dual Override\, including its release date.
 URL:https://www.gematsu.com/event/mega-man-39th-anniversary-special
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Mega-Man_12-16-26.jpg
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Mega-Man-Broadcast_12-16-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261217T090000
