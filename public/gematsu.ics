@@ -61,18 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261212T060000
-DTEND;TZID=America/New_York:20261212T063000
-DTSTAMP:20261212T042758Z
-CREATED:20261205T145849Z
-LAST-MODIFIED:20261212T042758Z
-UID:1091021-1797055200-1797057000@www.gematsu.com
-SUMMARY:Digimon Times Vol. 04
-DESCRIPTION:Bandai will host the Digimon Times Vol. 04 broadcast on December 12 at 3:00 a.m. PT / 6:00 a.m. ET / 20:00 JST. You will be able to watch it on YouTube (English\, Japanese). \nThe broadcast will feature the latest updates on Digimon anime\, games\, the Digimon Card Game\, merchandise\, events\, and more\, including the latest news on the Digimon Story: Time Stranger expansion downloadable content “A Hero’s Eternal Legacy.”
-URL:https://www.gematsu.com/event/digimon-times-vol-04
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Digimon-Times-Vol-04_12-12-26.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261215T050000
 DTEND;TZID=America/New_York:20261215T060000
 DTSTAMP:20261209T110652Z
