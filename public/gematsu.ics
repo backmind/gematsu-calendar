@@ -61,30 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261215T050000
-DTEND;TZID=America/New_York:20261215T060000
-DTSTAMP:20261209T110652Z
-CREATED:20261208T151354Z
-LAST-MODIFIED:20261209T110652Z
-UID:1091458-1797310800-1797314400@www.gematsu.com
-SUMMARY:Demon Slayer Corps Report Special Edition: Demon Slayer: Kimetsu no Yaiba Mobile Game New Information
-DESCRIPTION:Aniplex will host the “Demon Slayer Corps Report Special Edition: Demon Slayer: Kimetsu no Yaiba Mobile Game New Information” live stream on December 15 at 2:00 a.m. PT / 5:00 a.m. ET / 19:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature new information on the first official mobile game from Demon Slayer: Kimetsu no Yaiba. Presenters include Akari Kito (Japanese voice actor for Nezuko Kamado)\, Hideki Nishino (producer Demon Slayer: Kimetsu no Yaiba mobile game)\, and Yuma Takahashi (producer of the Demon Slayer: Kimetsu no Yaiba anime).
-URL:https://www.gematsu.com/event/demon-slayer-corps-report-special-edition-demon-slayer-kimetsu-no-yaiba-mobile-game-new-information
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Demon-Slayer-Mobile_12-15-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261215T060000
-DTEND;TZID=America/New_York:20261215T070000
-DTSTAMP:20261210T122539Z
-CREATED:20261210T122539Z
-LAST-MODIFIED:20261210T122539Z
-UID:1092018-1797314400-1797318000@www.gematsu.com
-SUMMARY:Suikoden Live Vol. 9
-DESCRIPTION:Konami will host the “Suikoden Live Vol. 9″ live stream on December 15 at 20:00 JST in celebration of the game’s launch. You will be able to watch it on YouTube. \nThe broadcast will feature the latest information on Suikoden STAR LEAP with hosts Itcho Mori and Hika Tsukishiro\, with guests Shun Horie and Miki Higashino.
-URL:https://www.gematsu.com/event/suikoden-live-vol-9
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Suikoden-Live_12-15-26.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261216T170000
 DTEND;TZID=America/New_York:20261216T173000
 DTSTAMP:20261211T215424Z
@@ -95,6 +71,30 @@ SUMMARY:Mega Man 39th Anniversary Special
 DESCRIPTION:Capcom will host a Mega Man Anniversary Special broadcast celebrating Mega Man‘s 39th anniversary on December 16 at 2:00 p.m. PT / 5:00 p.m. ET / September 17 at 07:00 JST. You will be able to watch it on YouTube (English\, Japanese). \nThe broadcast will feature the latest information on Mega Man: Dual Override\, including its release date.
 URL:https://www.gematsu.com/event/mega-man-39th-anniversary-special
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Mega-Man-Broadcast_12-16-26.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261217T060000
+DTEND;TZID=America/New_York:20261217T063000
+DTSTAMP:20261214T155143Z
+CREATED:20261215T110552Z
+LAST-MODIFIED:20261214T155143Z
+UID:1093345-1797487200-1797489000@www.gematsu.com
+SUMMARY:Nippon Ichi Software UNTITLED// Lite: December 17\, 2026
+DESCRIPTION:Nippon Ichi Software will host the “Nippon Ichi Software UNTITLED// Lite” broadcast on December 17 at 20:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature new updates on previously announced titles\, from major updates to downloadable content\, as well as the latest trailers and discounts.
+URL:https://www.gematsu.com/event/nippon-ichi-software-untitled-lite-december-17-2026
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_NIS-UNTITLED_12-17-26.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261217T060000
+DTEND;TZID=America/New_York:20261217T070000
+DTSTAMP:20261215T040507Z
+CREATED:20261215T040507Z
+LAST-MODIFIED:20261215T040507Z
+UID:1093399-1797487200-1797490800@www.gematsu.com
+SUMMARY:Bunny Garden Live: Emergency Stream - Gather 'Round\, Gentlemen!
+DESCRIPTION:qureate will host the “Bunny Garden Live: Emergency Stream – Gather ‘Round\, Gentlemen!” on December 17 at 20:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature Mio Hoshitani (Kana voice actor) and Yukina Shuto (Erisa voice actor)\, who will share a special announcement.
+URL:https://www.gematsu.com/event/bunny-garden-live-emergency-stream-gather-round-gentlemen
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Bunny-Garden_12-1-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261217T090000
@@ -131,6 +131,18 @@ SUMMARY:TYPE-MOON Project New Year's Eve TV Special 2026
 DESCRIPTION:Aniplex will air the TYPE-MOON Project end-of-year special program “Fate Project New Year’s Eve TV Special 2026” on December 31 at 22:00 JST across Tokyo MX\, BS11\, Gunma TV\, and Tochigi TV\, as well as Niconico and Abema. \nThe broadcast will discuss Fate/strange Fake\, which aired in 2026; the Witch on the Holy Night anime movie\, which is now in theaters; Fate/EXTRA Record and Melty Blood: Twi-Lumina\, which are due out in 2027; and Fate/Grand Order. \nPresenters include Ayako Kawsumi\, Haruki Ishiya\, Gakuto Kajiwara\, and Haruka Mori. Artist performances include Maaya Sakamoto\, Yoh Kamiyama\, YOSUKE from SPYAIR\, Hana Hope\, Hiroyuki Sawano\, 13.3g\, and ReoNa. \nAfter the broadcast\, a “New Year After Talk” will air from December 31 at 23:55 JST to January 1\, 2027 at 00:30 JST on YouTube.
 URL:https://www.gematsu.com/event/type-moon-project-new-years-eve-tv-special-2026
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/11/Event_TYPE-MOON-New-Year_12-31-26.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T091500
+DTSTAMP:20261215T141103Z
+CREATED:20261215T140949Z
+LAST-MODIFIED:20261215T141103Z
+UID:1093470-1799312400-1799313300@www.gematsu.com
+SUMMARY:Metroid Ravenous Direct: January 7\, 2027
+DESCRIPTION:Nintendo will host a Metroid Ravenous Direct on January 7\, 2027 at 6:00 a.m. PT / 9:00 a.m. ET. You will be able to watch it on YouTube (America\, Europe\, Japan) and Nintendo.com (America\, Europe\, Japan). \nThe broadcast will feature 15 minutes of new information.
+URL:https://www.gematsu.com/event/metroid-ravenous-direct-january-7-2027
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Metroid_01-07-27.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270520T210000
