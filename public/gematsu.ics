@@ -61,50 +61,26 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261217T060000
-DTEND;TZID=America/New_York:20261217T063000
-DTSTAMP:20261214T155143Z
-CREATED:20261215T110552Z
-LAST-MODIFIED:20261214T155143Z
-UID:1093345-1797487200-1797489000@www.gematsu.com
-SUMMARY:Nippon Ichi Software UNTITLED// Lite: December 17\, 2026
-DESCRIPTION:Nippon Ichi Software will host the “Nippon Ichi Software UNTITLED// Lite” broadcast on December 17 at 20:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature new updates on previously announced titles\, from major updates to downloadable content\, as well as the latest trailers and discounts.
-URL:https://www.gematsu.com/event/nippon-ichi-software-untitled-lite-december-17-2026
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_NIS-UNTITLED_12-17-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261217T060000
-DTEND;TZID=America/New_York:20261217T070000
-DTSTAMP:20261215T040507Z
-CREATED:20261215T040507Z
-LAST-MODIFIED:20261215T040507Z
-UID:1093399-1797487200-1797490800@www.gematsu.com
-SUMMARY:Bunny Garden Live: Emergency Stream - Gather 'Round\, Gentlemen!
-DESCRIPTION:qureate will host the “Bunny Garden Live: Emergency Stream – Gather ‘Round\, Gentlemen!” on December 17 at 20:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature Mio Hoshitani (Kana voice actor) and Yukina Shuto (Erisa voice actor)\, who will share a special announcement.
-URL:https://www.gematsu.com/event/bunny-garden-live-emergency-stream-gather-round-gentlemen
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Bunny-Garden_12-1-26.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261217T090000
-DTEND;TZID=America/New_York:20261217T100000
-DTSTAMP:20261217T041109Z
-CREATED:20261207T173058Z
-LAST-MODIFIED:20261217T041109Z
-UID:1091199-1797498000-1797501600@www.gematsu.com
-SUMMARY:STRANGER THAN HEAVEN Special Show
-DESCRIPTION:SEGA will host the “STRANGER THAN HEAVEN Special Show\,” which will air on December 17 at 6:00 a.m. PT / 9:00 a.m. ET / 23:00 JST. You will be able to watch it on YouTube (English\, Japanese). \nThe broadcast will feature “a major announcement” about the game.
-URL:https://www.gematsu.com/event/stranger-than-heaven-special-show
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_STH-Special-Show_12-17-26.jpg
+DTSTART;TZID=America/New_York:20261218T050000
+DTEND;TZID=America/New_York:20261218T060000
+DTSTAMP:20261218T025021Z
+CREATED:20261218T025021Z
+LAST-MODIFIED:20261218T025021Z
+UID:1094058-1797570000-1797573600@www.gematsu.com
+SUMMARY:Tales of the Abyss Reprise and Tales of 30th Anniversary Finale Special
+DESCRIPTION:Bandai Namco will host the Tales of the Abyss: Reprise and Tales of 30th Anniversary Finale Special on December 18 at 2:00 a.m. PT / 5:00 a.m. ET / 19:00 JST. You will be able to watch it on YouTube. \nThe broadcast will celebrate the release of Tales of the Abyss Reprise and the 30th anniversary finale of the Tales of. It will feature guests Chihiro Suzuki and Yukana\, and share various information about Tales of the Abyss Reprise. It will also look back at projects implemented during the Tales of 30th anniversary year\, and share the latest news about Tales of Festival 2027. A “certain person” will be appearing as a special guest.
+URL:https://www.gematsu.com/event/tales-of-the-abyss-reprise-and-tales-of-30th-anniversary-finale-special
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Tales-Abyss_12-18-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261220T030000
-DTSTAMP:20261204T060813Z
+DTSTAMP:20261217T144955Z
 CREATED:20261013T023909Z
-LAST-MODIFIED:20261204T060813Z
+LAST-MODIFIED:20261217T144955Z
 UID:1083778-1797620400-1797735600@www.gematsu.com
 SUMMARY:Jump Festa 2027
-DESCRIPTION:Jump Festa 2027 will run from December 19 to 20 at Makuhari Messe in Chiba\, Japan. \nVideo game-related exhibitors include: \nBandai Namco Entertainment\nBLEACH Mirrors High (iOS\, Android)Digimon UP (iOS\, Android)Naruto Mobile (iOS\, Android)One Piece: Grand Gourment (Switch 2\, Switch\, PC\, iOS\, Android)One Piece: Treasure Cruise (iOS\, Android)\nShueisha Games\nHOSHiN ENGi Re:surrection (PS5\, Switch 2\, PC)Jujutsu Kaisen Rumble: Survivaton (PS5\, Xbox Series\, Switch 2\, PC)\nSquare Enix (Jump Festa 2027 special website)\nDragon Quest Monsters: The Withered World (PS5\, Xbox Series\, Switch 2\, Switch\, PC) – TheaterFinal Fantasy VII Revelation (PS5\, Xbox Series\, Switch 2\, PC) – TheaterFinal Fantasy XIV: Evercold (PS5\, Xbox Series\, Switch 2\, PS4\, PC) – TheaterRomancing SaGa 3: Destinies United (PS5\, Xbox Series\, Switch 2\, Switch\, PC) – Theater
+DESCRIPTION:Jump Festa 2027 will run from December 19 to 20 at Makuhari Messe in Chiba\, Japan. \nVideo game-related exhibitors include: \nBandai Namco Entertainment\nBLEACH Mirrors High (iOS\, Android)Digimon UP (iOS\, Android)Dragon Ball: Sparking! ZERO (PS5\, Xbox Series\, Switch 2\, Switch\, PC)JoJo’s Bizarre Adventure: Last Survivor (Arcade)Naruto Mobile (iOS\, Android)One Piece: Grand Gourment (Switch 2\, Switch\, PC\, iOS\, Android)One Piece: Legendary Stones and the Gigant Reel of Fate (Arcade)One Piece: Treasure Cruise (iOS\, Android)\nShueisha Games\nHOSHiN ENGi Re:surrection (PS5\, Switch 2\, PC)Jujutsu Kaisen Rumble: Survivaton (PS5\, Xbox Series\, Switch 2\, PC)\nSquare Enix (Jump Festa 2027 special website)\nDragon Quest Monsters: The Withered World (PS5\, Xbox Series\, Switch 2\, Switch\, PC) – TheaterFinal Fantasy VII Revelation (PS5\, Xbox Series\, Switch 2\, PC) – TheaterFinal Fantasy XIV: Evercold (PS5\, Xbox Series\, Switch 2\, PS4\, PC) – TheaterRomancing SaGa 3: Destinies United (PS5\, Xbox Series\, Switch 2\, Switch\, PC) – Theater
 URL:https://www.gematsu.com/event/jump-festa-2027
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/10/Event_Jump-Festa-2027_12-19-26.jpg
 END:VEVENT
