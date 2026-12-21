@@ -61,18 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261218T190000
-DTEND;TZID=America/New_York:20261220T030000
-DTSTAMP:20261217T144955Z
-CREATED:20261013T023909Z
-LAST-MODIFIED:20261217T144955Z
-UID:1083778-1797620400-1797735600@www.gematsu.com
-SUMMARY:Jump Festa 2027
-DESCRIPTION:Jump Festa 2027 will run from December 19 to 20 at Makuhari Messe in Chiba\, Japan. \nVideo game-related exhibitors include: \nBandai Namco Entertainment\nBLEACH Mirrors High (iOS\, Android)Digimon UP (iOS\, Android)Dragon Ball: Sparking! ZERO (PS5\, Xbox Series\, Switch 2\, Switch\, PC)JoJo’s Bizarre Adventure: Last Survivor (Arcade)Naruto Mobile (iOS\, Android)One Piece: Grand Gourment (Switch 2\, Switch\, PC\, iOS\, Android)One Piece: Legendary Stones and the Gigant Reel of Fate (Arcade)One Piece: Treasure Cruise (iOS\, Android)\nShueisha Games\nHOSHiN ENGi Re:surrection (PS5\, Switch 2\, PC)Jujutsu Kaisen Rumble: Survivaton (PS5\, Xbox Series\, Switch 2\, PC)\nSquare Enix (Jump Festa 2027 special website)\nDragon Quest Monsters: The Withered World (PS5\, Xbox Series\, Switch 2\, Switch\, PC) – TheaterFinal Fantasy VII Revelation (PS5\, Xbox Series\, Switch 2\, PC) – TheaterFinal Fantasy XIV: Evercold (PS5\, Xbox Series\, Switch 2\, PS4\, PC) – TheaterRomancing SaGa 3: Destinies United (PS5\, Xbox Series\, Switch 2\, Switch\, PC) – Theater
-URL:https://www.gematsu.com/event/jump-festa-2027
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/10/Event_Jump-Festa-2027_12-19-26.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261222T090000
 DTEND;TZID=America/New_York:20261222T211500
 DTSTAMP:20261218T140841Z
@@ -85,14 +73,26 @@ URL:https://www.gematsu.com/event/the-legend-of-zelda-movie-direct-december-22-2
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Zelda-Movie-Direct_12-22-26.jpg
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261225T060000
+DTEND;TZID=America/New_York:20261225T073000
+DTSTAMP:20261221T052023Z
+CREATED:20261221T052023Z
+LAST-MODIFIED:20261221T052023Z
+UID:1094315-1798178400-1798183800@www.gematsu.com
+SUMMARY:Persona 30th Anniversary Christmas Special
+DESCRIPTION:ATLUS will host the Persona 30th Anniversary Christmas Special live stream on December 25 at 20:00 JST. You will be able to watch it on YouTube. \nThe broadcast is a Christmas edition of the “Persona 30th Anniversary Merchandise and Event News Channel\,” which shares the latest Persona series merchandise and event information. Hosted by Neki Matsuzawa (Chiaki Matsuzawa)\, with guests Mafia Kajita and P-Studio general producer Kazuhisa Wada\, the broadcast will introduce the latest information on Persona series 30th anniversary merchandise and events. \nVariety segments featured in the Christmas edition include “Persona Quiz EXTRA\,” a Weiß Schwarz pack opening challenge\, Persona 4 Arena Ultimax battles\, and more. Whenever presenters complete a challenge during the broadcast\, additional Christmas presents will unlock for viewers.
+URL:https://www.gematsu.com/event/persona-30th-anniversary-christmas-special
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Persona-30_12-25-26.jpg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261225T190000
 DTEND;TZID=America/New_York:20261227T063000
-DTSTAMP:20261218T064805Z
+DTSTAMP:20261220T180753Z
 CREATED:20261218T064750Z
-LAST-MODIFIED:20261218T064805Z
+LAST-MODIFIED:20261220T180753Z
 UID:1094130-1798225200-1798353000@www.gematsu.com
 SUMMARY:Granblue Fantasy Fes 2026
-DESCRIPTION:Cygames will host Granblue Fantasy Fes 2026 from December 26 to 27 at Tokyo Big Sight in Odaiba\, Tokyo. \nDecember 26 (YouTube \n9:00 – Exhibition Opens9:00 to 10:20 – Opening & Granblue Fantasy So Far (Satellite) – The annual “Opening & Granblue Fantasy So Far” returns from the Satellite Stage!10:20 to 11:15 – Granblue Fantasy Fes Special Character Live Day 1 – A special live stage featuring Granblue Fantasy characters! Let’s get pumped together with cheers and applause!11:35 to 12:45 – Official Cast Stage – Granblue Fantasy characters in the real world…! A scenario stage by the official cast!12:55 to 15:10 – Granblue TV Channel! Fes Special Edition – A jam-packed show with wonderful guests full of fun variety segments\, the latest game information\, future updates\, and more!15:30 to 16:30 – Official Cast Entertainment Stage – Granblue Fantasy characters in the real world…! A variety of performances by the official cast!17:05 to 18:40 – Granblue Night Party – Don’t miss this one-day-only special stage where star-studded cast members deliver the diverse music of Granblue!19:00 to 20:30 – Tokyo Big Sight Granblue Fantasy Collection – A fashion show featuring official cast members! Look forward to a special stage you can only see here!20:30 – Exhibition Closes\nDecember 27 (YouTube) \n9:00 to 10:20 – Opening & Granblue Q&A (Satellite) – The annual “Opening & Granblue Q&A” returns from the Satellite Stage!10:20 to 11:40 – Granblue Fantasy Fes 10th Anniversary: Skyfarers’ Only-In-Granblue Rankings! – Celebrating the 10th Granblue Fantasy Fes\, various rankings are revealed! Starting with the staple “Only-In-Granblue Awards\,” we will unveil all kinds of No. 1 records!12:00 to 14:00 – Official Cast Entertainment Stage / Band Stage – Granblue Fantasy characters in the real world…! A variety of performances by the official cast!14:25 to 15:20 – Granblue Fantasy Fes Special Character Live Day 2 – A special live stage featuring Granblue Fantasy characters! Let’s get pumped together with cheers and applause!15:40 to 18:10 – Granblue Fantasy Official Broadcast: Year-End Special Edition – A jam-packed show with wonderful guests full of fun variety segments\, the latest game information\, future updates\, and more!18:30 to 20:00 – Granblue Fantasy Fes 2026 Special Show – Trails to Azure: Book of the Sky – A special show that brings your journey with Granblue Fantasy to life through beautiful\, vivid visuals\, music\, and powerful\, astonishing scenes!20:30 – Exhibition Closes
+DESCRIPTION:Cygames will host Granblue Fantasy Fes 2026 from December 26 to 27 at Tokyo Big Sight in Odaiba\, Tokyo. \nDecember 26 (YouTube) \n9:00 – Exhibition Opens9:00 to 10:20 – Opening & Granblue Fantasy So Far (Satellite) – The annual “Opening & Granblue Fantasy So Far” returns from the Satellite Stage!10:20 to 11:15 – Granblue Fantasy Fes Special Character Live Day 1 – A special live stage featuring Granblue Fantasy characters! Let’s get pumped together with cheers and applause!11:35 to 12:45 – Official Cast Stage – Granblue Fantasy characters in the real world…! A scenario stage by the official cast!12:55 to 15:10 – Granblue TV Channel! Fes Special Edition – A jam-packed show with wonderful guests full of fun variety segments\, the latest game information\, future updates\, and more!15:30 to 16:30 – Official Cast Entertainment Stage – Granblue Fantasy characters in the real world…! A variety of performances by the official cast!17:05 to 18:40 – Granblue Night Party – Don’t miss this one-day-only special stage where star-studded cast members deliver the diverse music of Granblue!19:00 to 20:30 – Tokyo Big Sight Granblue Fantasy Collection – A fashion show featuring official cast members! Look forward to a special stage you can only see here!20:30 – Exhibition Closes\nDecember 27 (YouTube) \n9:00 to 10:20 – Opening & Granblue Q&A (Satellite) – The annual “Opening & Granblue Q&A” returns from the Satellite Stage!10:20 to 11:40 – Granblue Fantasy Fes 10th Anniversary: Skyfarers’ Only-In-Granblue Rankings! – Celebrating the 10th Granblue Fantasy Fes\, various rankings are revealed! Starting with the staple “Only-In-Granblue Awards\,” we will unveil all kinds of No. 1 records!12:00 to 14:00 – Official Cast Entertainment Stage / Band Stage – Granblue Fantasy characters in the real world…! A variety of performances by the official cast!14:25 to 15:20 – Granblue Fantasy Fes Special Character Live Day 2 – A special live stage featuring Granblue Fantasy characters! Let’s get pumped together with cheers and applause!15:40 to 18:10 – Granblue Fantasy Official Broadcast: Year-End Special Edition – A jam-packed show with wonderful guests full of fun variety segments\, the latest game information\, future updates\, and more!18:30 to 20:00 – Granblue Fantasy Fes 2026 Special Show – Trails to Azure: Book of the Sky – A special show that brings your journey with Granblue Fantasy to life through beautiful\, vivid visuals\, music\, and powerful\, astonishing scenes!20:30 – Exhibition Closes
 URL:https://www.gematsu.com/event/granblue-fantasy-fes-2026
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Granblue-Fantasy-Festival-2026_12-26-26.jpg
 END:VEVENT
