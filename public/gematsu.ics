@@ -61,18 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261222T090000
-DTEND;TZID=America/New_York:20261222T211500
-DTSTAMP:20261218T140841Z
-CREATED:20261218T140841Z
-LAST-MODIFIED:20261218T140841Z
-UID:1094145-1797930000-1797974100@www.gematsu.com
-SUMMARY:The Legend of Zelda (Movie) Direct: December 22\, 2026
-DESCRIPTION:Nintendo will host a The Legend of Zelda (Movie) Direct on December 22 at 6:00 a.m. PT / 9:00 a.m. ET / 23:00 JST. You will be able to watch it on YouTube (Americas\, Europe\, Japan) and Nintendo.com (Americas\, Europe\, Japan). \nThe broadcast will feature “a first look at the world of The Legend of Zelda brought to life in a live-action film.” No game information will be included in the presentation.
-URL:https://www.gematsu.com/event/the-legend-of-zelda-movie-direct-december-22-2026
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Zelda-Movie-Direct_12-22-26.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261225T060000
 DTEND;TZID=America/New_York:20261225T073000
 DTSTAMP:20261221T052023Z
