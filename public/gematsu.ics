@@ -61,18 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261225T060000
-DTEND;TZID=America/New_York:20261225T073000
-DTSTAMP:20261221T052023Z
-CREATED:20261221T052023Z
-LAST-MODIFIED:20261221T052023Z
-UID:1094315-1798178400-1798183800@www.gematsu.com
-SUMMARY:Persona 30th Anniversary Christmas Special
-DESCRIPTION:ATLUS will host the Persona 30th Anniversary Christmas Special live stream on December 25 at 20:00 JST. You will be able to watch it on YouTube. \nThe broadcast is a Christmas edition of the “Persona 30th Anniversary Merchandise and Event News Channel\,” which shares the latest Persona series merchandise and event information. Hosted by Neki Matsuzawa (Chiaki Matsuzawa)\, with guests Mafia Kajita and P-Studio general producer Kazuhisa Wada\, the broadcast will introduce the latest information on Persona series 30th anniversary merchandise and events. \nVariety segments featured in the Christmas edition include “Persona Quiz EXTRA\,” a Weiß Schwarz pack opening challenge\, Persona 4 Arena Ultimax battles\, and more. Whenever presenters complete a challenge during the broadcast\, additional Christmas presents will unlock for viewers.
-URL:https://www.gematsu.com/event/persona-30th-anniversary-christmas-special
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Persona-30_12-25-26.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261225T190000
 DTEND;TZID=America/New_York:20261227T063000
 DTSTAMP:20261224T064049Z
@@ -107,6 +95,30 @@ SUMMARY:Arknights: Endfield 1st Anniversary Celebration and 2.0 Preview Special 
 DESCRIPTION:Publisher GRYPHLINE and developer Mountain Contour will host the Arknights: Endfield 1st Anniversary Celebration and 2.0 Preview Special Program on December 29 at 3:30 a.m. PT / 6:30 a.m. ET. You will be able to watch it on YouTube (English\, Japanese\, Korean\, Traditional Chinese). \n“A massive ship is setting out across the windswept wasteland. Endministrator\, set sail with us to where the silent land awaits the sound of your footsteps.”
 URL:https://www.gematsu.com/event/arknights-endfield-1st-anniversary-celebration-and-2-0-preview-special-program
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Arknights-Endfield_12-29-26.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261230T050000
+DTEND;TZID=America/New_York:20261230T060000
+DTSTAMP:20261225T072615Z
+CREATED:20261225T072615Z
+LAST-MODIFIED:20261225T072615Z
+UID:1094608-1798606800-1798610400@www.gematsu.com
+SUMMARY:Suikoden 2026 Year-End Special Program
+DESCRIPTION:Konami will host the Suikoden 2026 Year-End Special Program on December 30 at 2:00 a.m. PT / 5:00 a.m. ET / 19:00 JST. You will be able to watch it on YouTube. \nThe broadcast will feature the cast from Suikoden: The Anime\, the mobile game Suikoden STAR LEAP\, and the Suikoden stage play\, while recapping episodes one to 12 of the anime and sharing the latest gameplay footage and series information.
+URL:https://www.gematsu.com/event/suikoden-2026-year-end-special-program
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Suikoden-Year-End_12-30-26.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261230T063000
+DTEND;TZID=America/New_York:20261230T073000
+DTSTAMP:20261225T072829Z
+CREATED:20261225T072829Z
+LAST-MODIFIED:20261225T072829Z
+UID:1094610-1798612200-1798615800@www.gematsu.com
+SUMMARY:Zenless Zone Zero Version 3.5 "In Our Times" Special Program
+DESCRIPTION:miHoYo will host the Zenless Zone Zero Version 3.5 “In Our Times” Special Program on December 30 at 3:30 a.m. PT / 6:30 a.m. ET. You will be able to watch it on YouTube (English\, Japanese\, Korean\, Traditional Chinese). \nThe teaser text reads\, “Dawn breaks over Roscaelifer once again\, and to commemorate the Completion Anniversary\, the renowned songstress breaks out of her extended hiatus to take the stage! In the middle of this grand celebration\, the Ridu Times keeps dropping one sensational scoop after another!? Our behind-the-scenes journalists will also be dropping by this program to bring you even more exclusive news!” \nAn exclusive redemption code will be dropped during the stream.
+URL:https://www.gematsu.com/event/zenless-zone-zero-version-3-5-in-our-times-special-program
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_ZZZ_12-30-26.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261231T080000
