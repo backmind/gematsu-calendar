@@ -61,18 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261229T063000
-DTEND;TZID=America/New_York:20261229T073000
-DTSTAMP:20261224T071104Z
-CREATED:20261224T071104Z
-LAST-MODIFIED:20261224T071104Z
-UID:1094581-1798525800-1798529400@www.gematsu.com
-SUMMARY:Arknights: Endfield 1st Anniversary Celebration and 2.0 Preview Special Program
-DESCRIPTION:Publisher GRYPHLINE and developer Mountain Contour will host the Arknights: Endfield 1st Anniversary Celebration and 2.0 Preview Special Program on December 29 at 3:30 a.m. PT / 6:30 a.m. ET. You will be able to watch it on YouTube (English\, Japanese\, Korean\, Traditional Chinese). \n“A massive ship is setting out across the windswept wasteland. Endministrator\, set sail with us to where the silent land awaits the sound of your footsteps.”
-URL:https://www.gematsu.com/event/arknights-endfield-1st-anniversary-celebration-and-2-0-preview-special-program
-ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Arknights-Endfield_12-29-26.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261230T050000
 DTEND;TZID=America/New_York:20261230T060000
 DTSTAMP:20261225T072615Z
