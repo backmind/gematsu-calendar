@@ -73,6 +73,18 @@ URL:https://www.gematsu.com/event/metroid-ravenous-direct-january-7-2027
 ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2026/12/Event_Metroid_01-07-27.jpg
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270109T070000
+DTEND;TZID=America/New_York:20270109T080000
+DTSTAMP:20270102T033943Z
+CREATED:20270102T033402Z
+LAST-MODIFIED:20270102T033943Z
+UID:1094817-1799478000-1799481600@www.gematsu.com
+SUMMARY:ANANTA Release Showcase
+DESCRIPTION:Publisher NetEase Games and developer Naked Rain will host the ANANTA Release Showcase on January 9 at 4:00 a.m. PT / 7:00 a.m. ET. You will be able to watch it on YouTube (English\, Japanese\, Korean). \n“Get a closer look at the game’s core features\, from combat and city life\, to multiplayer and more. We’ll also reveal launch rewards and share what’s planned for future updates. Plus\, keep an eye out for surprise redeem codes dropping during the live stream!”
+URL:https://www.gematsu.com/event/ananta-release-showcase
+ATTACH;FMTTYPE=image/jpeg:https://www.gematsu.com/wp-content/uploads/2027/01/Event_ANANTA_12-09-27.jpg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270213T140000
 DTEND;TZID=America/New_York:20270213T180000
 DTSTAMP:20261230T155357Z
